@@ -1,0 +1,40 @@
+.booking-form{
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    margin: 20px auto;
+    gap: 10px;
+    animation: fadeIn 1s ease;
+}
+
+.booking-form label{
+    text-align: left;
+    font-weight: bold;
+}
+
+.booking-form input, .booking-form select{
+    padding: 8px;
+    border: 1px solid var(--green);
+    border-radius: 5px;
+    font-family: 'Noto Serif', serif;
+}
+
+.booking-form button{
+    background-color: var(--orange);
+    color: white;
+    border: none;
+    padding: 10px;
+    font-family: 'Noto Serif', serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.booking-form button:hover{
+    background-color: var(--dark-green);
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(15px);}
+    to {opacity: 1; transform: translateY(0);}
+}

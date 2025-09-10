@@ -1,0 +1,14 @@
+.banner{
+    background-color: var(--yellow);
+    text-align: center;
+    padding: 15px;
+    font-family: 'Noto Serif', serif;
+    font-weight: bold;
+    color: var(--dark-green);
+    animation: slideIn 1s ease;
+}
+
+@keyframes slideIn {
+    from {transform: translateY(-50px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}

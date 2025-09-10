@@ -1,0 +1,9 @@
+.booking{
+    text-align: center;
+    padding: 30px;
+    font-family: 'noto Serif', serif;
+}
+
+.booking h2{
+    color: var(--dark-green);
+}

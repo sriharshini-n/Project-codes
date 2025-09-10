@@ -1,0 +1,20 @@
+:root{
+  --yellow: #FFD93d;
+  --orange: #FFB347;
+  --green: #90be6d;
+  --dark-green: #2a6041;
+}
+
+body{
+  margin: 0;
+  background-color: #fffdf7;
+  font-family: 'Noto Serif', serif;
+}
+
+h1,h2,h3{
+  margin: 0;
+}
+
+img{
+  max-width: 100%;
+}

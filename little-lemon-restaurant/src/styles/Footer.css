@@ -1,0 +1,8 @@
+.footer{
+    background-color: var(--dark-green);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-family: 'Noto Serif', serif;
+    font-size: 14px;
+}
